@@ -1,0 +1,9 @@
+{
+  "name": "mfe-users-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/mfe-users-e2e/src",
+  "implicitDependencies": ["mfe-users"],
+  "// targets": "to see all targets run: nx show project mfe-users-e2e --web",
+  "targets": {}
+}
